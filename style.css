@@ -1,0 +1,49 @@
+.box {
+    height: 95px;
+    width: 95px;
+    border-radius: 10px;
+    font-size: 50px;
+    color: #93a3b1;
+    background-color: #322214;
+}
+
+.game{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    position: absolute;
+    left: 610px;
+    top: 140px;
+}
+
+body{
+    text-align: center;
+    background-color: #8f6593;
+    background-image: url(pexels-elti-meshau-107925-333850.jpg);
+    background-size:cover;
+}
+#reset{
+    height: 40px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 450px;
+    left: 715px;
+    border-radius: 8px; 
+}
+
+.win{
+    font-size: 40px;
+    color: gold;
+}
+.hide{
+    display: none;
+}
+h1{
+    color: black;
+    font-size: 40px;
+}
+
